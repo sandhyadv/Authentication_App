@@ -1,0 +1,22 @@
+<div class="min-h-screen bg-gray-100">
+
+  <nav class="bg-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-600">Customer Dashboard</h1>
+      <button 
+        (click)="logout()"
+        class="bg-red-500 hover:bg-red-600 text-white px-4 py-2 rounded-lg transition duration-200"
+      >
+        Logout
+      </button>
+    </div>
+  </nav>
+
+  <div class="max-w-7xl mx-auto px-4 py-8">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+      <h2 class="text-2xl font-semibold text-gray-800 mb-2">Welcome, {{ username }}!</h2>
+      <p class="text-gray-600">You are logged in as a Customer</p>
+    </div>
+
+  </div>
+</div>

@@ -1,0 +1,47 @@
+<div class="min-h-screen flex flex-col items-center justify-center p-4">
+
+  <div class="flex justify-center mb-4">
+    <img src="https://static.wixstatic.com/media/6c0240_f9c9cc6303684f3fbd3682a849e7722f~mv2.png/v1/fill/w_316,h_158,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/acengageFinal%20Logo.png" alt="acengage Logo" class="h-20">
+  </div>
+
+  <div class="bg-white rounded-lg shadow-2xl p-8 w-full max-w-md">
+    <h1 class="text-3xl font-bold text-center text-gray-800 mb-8">Login</h1>
+    
+    <form (ngSubmit)="onLogin()" class="space-y-6">
+      <div>
+        <label for="username" class="block text-sm font-medium text-gray-700 mb-2">Username</label>
+        <input 
+          id="username"
+          type="text" 
+          [(ngModel)]="username" 
+          name="username"
+          class="w-full px-4 py-2 border border-gray-300 rounded-lg outline-none"
+          placeholder="Enter username"
+        >
+      </div>
+
+      <div>
+        <label for="password" class="block text-sm font-medium text-gray-700 mb-2">Password</label>
+        <input 
+          id="password"
+          type="password" 
+          [(ngModel)]="password" 
+          name="password"
+          class="w-full px-4 py-2 border border-gray-300 rounded-lg outline-none"
+          placeholder="Enter password"
+        >
+      </div>
+
+      <div *ngIf="errorMessage" class="bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded-lg">
+        {{ errorMessage }}
+      </div>
+
+      <button 
+        type="submit" 
+        class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-lg transition duration-200"
+      >
+        Login
+      </button>
+    </form>
+  </div>
+</div>
